@@ -381,7 +381,17 @@ Unlock My Heart 💖
 </div>
 
 <script>
-
+function toggleSong(){
+    const a = document.getElementById('loveSong');
+    const b = document.getElementById('songBtn');
+    if(a.paused){
+        a.play();
+        b.textContent = 'Pause Song ⏸️';
+    } else {
+        a.pause();
+        b.textContent = 'Loved Song 🦤';
+    }
+}
 function unlockWebsite() {
     const password = document.getElementById("passwordInput").value;
 
